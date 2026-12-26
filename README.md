@@ -198,7 +198,8 @@ Registration: UDYAM-TN-27-0023934
 License
 
 This project is provided for educational and demonstration purposes. You may adapt it for learning and non-commercial projects with appropriate attribution.
-
+---
+![ESP32 Wi-Fi Smart Air Quality Monitoring System - Rajan Robotics](ESP32_WiFi_Smart_Air_Quality_Monitoring_System.png)
 ---
 
 Rajan Robotics – Vision to Reality
